@@ -1,0 +1,15 @@
+query CartTransformRunInput {
+  cart {
+    lines {
+      id
+      quantity
+      merchandise {
+        ... on ProductVariant {
+          id
+          title
+          __typename
+        }
+      }
+    }
+  }
+}
